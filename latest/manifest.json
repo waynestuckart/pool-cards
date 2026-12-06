@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "date": "2026-12-05",
-  "generated_at": "2026-12-05T06:02:19-06:00",
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T06:05:25-06:00",
   "nfl_week": 13,
   "cards": [
     {
@@ -12,7 +12,7 @@
       "full_file": "nfl_scores.webp",
       "width": 1080,
       "height": 1920,
-      "alt": "NFL Week 13 scoreboard. Final: KC 17, LAR 10. 13 games remaining, from DET at ATL Sun 12:00 PM CT to DAL at SEA Mon 7:15 PM CT, with TV networks."
+      "alt": "NFL Week 13 scoreboard. Final: KC 17, LAR 10. 13 games remaining, from DET at ATL 12:00 PM CT to DAL at SEA Mon 7:15 PM CT, with TV networks."
     },
     {
       "id": "nfl_model_picks",
@@ -32,7 +32,7 @@
       "full_file": "nfl_expert_picks.webp",
       "width": 1080,
       "height": 1920,
-      "alt": "Week 13 straight-up picks grid from 9 published experts (CBS Sports, ESPN (11-analyst majority), NFL.com (5-editor majority)). Everyone who picked agreed on DET, CHI, CIN, GB, SF, TB, PHI, DEN, MIN, BUF, SEA."
+      "alt": "Week 13 straight-up picks grid from 10 published experts (CBS Sports, ESPN (11-analyst majority), NFL.com (5-editor majority), Sports Illustrated (10-writer majority)). Everyone who picked agreed on DET, CIN, GB, SF, TB, PHI, DEN, MIN, BUF, SEA."
     },
     {
       "id": "nfl_standings",
@@ -62,7 +62,7 @@
       "full_file": "nfl_ats_late.webp",
       "width": 1080,
       "height": 1920,
-      "alt": "Against the spread, late and primetime games: model's likely winner, its line and chance to cover for 6 games. Best: PIT +1.5 58%, SEA -6.5 44%, PHI -3.5 42%. Lowest: DEN -16.5 22%. Model estimate, not betting advice."
+      "alt": "Against the spread, late and primetime games: model's likely winner, its line and chance to cover for 6 games. Best: PIT +2.5 61%, PHI -3.5 42%, SEA -7 41%. Lowest: DEN -17.5 20%. Model estimate, not betting advice."
     }
   ]
 }
