@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "date": "2026-12-07",
-  "generated_at": "2026-12-07T05:58:02-06:00",
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T05:56:30-06:00",
   "nfl_week": 13,
   "cards": [
     {
@@ -12,7 +12,7 @@
       "full_file": "nfl_scores.webp",
       "width": 1080,
       "height": 1920,
-      "alt": "NFL Week 13 scoreboard. Final: KC 17, LAR 10; DET 20, ATL 12; CHI 27, JAX 9; CLE 27, CIN 10 (+9 more). 1 games remaining, from DAL at SEA 7:15 PM CT to DAL at SEA 7:15 PM CT, with TV networks."
+      "alt": "NFL Week 13 scoreboard. Final: KC 17, LAR 10; DET 20, ATL 12; CHI 27, JAX 9; CLE 27, CIN 10 (+10 more)."
     },
     {
       "id": "nfl_model_picks",
@@ -22,7 +22,7 @@
       "full_file": "nfl_model_picks.webp",
       "width": 1080,
       "height": 1920,
-      "alt": "Stats-only model straight-up win probabilities for 1 remaining Week 13 games (ignores injuries). Strongest: SEA 63% over DAL."
+      "alt": "Stats-only model straight-up win probabilities for 15 remaining Week 14 games (ignores injuries). Strongest: DET 77% over TEN, CHI 68% over MIA, SF 65% over LAR."
     },
     {
       "id": "nfl_expert_picks",
@@ -46,13 +46,23 @@
     },
     {
       "id": "nfl_ats_early",
-      "title": "Model vs Spread",
+      "title": "Model vs Spread: Early Games",
       "pick_type": "against_spread",
       "preview_file": "nfl_ats_early.preview.webp",
       "full_file": "nfl_ats_early.webp",
       "width": 1080,
       "height": 1920,
-      "alt": "Against the spread, remaining games: model's likely winner, its line and chance to cover for 1 game. Best: SEA -6.5 44%. Lock candidate: SEA -6.5 (44% cover). Model estimate, not betting advice."
+      "alt": "Against the spread, early games: model's likely winner, its line and chance to cover for 10 games. Best: DET -8.5 54%, CLE -4.5 49%, CAR -5.5 49%. Lowest: CHI -16.5 23%. Lock candidate: DET -8.5 (54% cover). Model estimate, not betting advice."
+    },
+    {
+      "id": "nfl_ats_late",
+      "title": "Model vs Spread: Late Games",
+      "pick_type": "against_spread",
+      "preview_file": "nfl_ats_late.preview.webp",
+      "full_file": "nfl_ats_late.webp",
+      "width": 1080,
+      "height": 1920,
+      "alt": "Against the spread, late and primetime games: model's likely winner, its line and chance to cover for 5 games. Best: LV -3.5 53%, SF -5.5 49%, BUF -2.5 47%. Lowest: SEA -7 43%. Model estimate, not betting advice."
     }
   ]
 }
