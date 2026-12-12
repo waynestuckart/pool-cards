@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "date": "2026-12-11",
-  "generated_at": "2026-12-11T05:57:57-06:00",
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T05:55:01-06:00",
   "nfl_week": 14,
   "cards": [
     {
@@ -52,7 +52,7 @@
       "full_file": "nfl_ats_early.webp",
       "width": 1080,
       "height": 1920,
-      "alt": "Against the spread, early games: model's likely winner, its line and chance to cover for 9 games. Best: CLE -3 52%, DET -9.5 52%, CAR -5.5 49%. Lowest: CHI -15.5 25%. Model estimate, not betting advice."
+      "alt": "Against the spread, early games: model's likely winner, its line and chance to cover for 9 games. Best: CLE -3 52%, CAR -5.5 49%, DET -10 48%. Lowest: CHI -15.5 25%. Model estimate, not betting advice."
     },
     {
       "id": "nfl_ats_late",
@@ -62,7 +62,7 @@
       "full_file": "nfl_ats_late.webp",
       "width": 1080,
       "height": 1920,
-      "alt": "Against the spread, late and primetime games: model's likely winner, its line and chance to cover for 5 games. Best: LV -3 53%, SF -5.5 49%, BUF -2.5 47%. Lowest: SEA -8.5 40%. Lock candidate: LV -3 (53% cover). Model estimate, not betting advice."
+      "alt": "Against the spread, late and primetime games: model's likely winner, its line and chance to cover for 5 games. Best: LV -3 53%, SF -5.5 49%, BUF -2.5 47%. Lowest: SEA -9.5 37%. Lock candidate: LV -3 (53% cover). Model estimate, not betting advice."
     }
   ]
 }
