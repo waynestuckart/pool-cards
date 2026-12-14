@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "date": "2026-12-13",
-  "generated_at": "2026-12-13T05:58:16-06:00",
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T06:02:04-06:00",
   "nfl_week": 14,
   "cards": [
     {
@@ -12,7 +12,7 @@
       "full_file": "nfl_scores.webp",
       "width": 1080,
       "height": 1920,
-      "alt": "NFL Week 14 scoreboard. Final: MIN 10, NE 9. 14 games remaining, from KC at CIN 12:00 PM CT to PIT at JAX Mon 7:15 PM CT, with TV networks."
+      "alt": "NFL Week 14 scoreboard. Final: MIN 10, NE 9; CIN 30, KC 20; CLE 27, ATL 13; DET 31, TEN 24 (+10 more). 1 games remaining, from PIT at JAX 7:15 PM CT to PIT at JAX 7:15 PM CT, with TV networks."
     },
     {
       "id": "nfl_model_picks",
@@ -22,7 +22,7 @@
       "full_file": "nfl_model_picks.webp",
       "width": 1080,
       "height": 1920,
-      "alt": "Stats-only model straight-up win probabilities for 14 remaining Week 14 games (ignores injuries). Strongest: DET 77% over TEN, CHI 68% over MIA, SF 65% over LAR."
+      "alt": "Stats-only model straight-up win probabilities for 1 remaining Week 14 games (ignores injuries). Strongest: JAX 62% over PIT."
     },
     {
       "id": "nfl_expert_picks",
@@ -46,23 +46,13 @@
     },
     {
       "id": "nfl_ats_early",
-      "title": "Model vs Spread: Early Games",
+      "title": "Model vs Spread",
       "pick_type": "against_spread",
       "preview_file": "nfl_ats_early.preview.webp",
       "full_file": "nfl_ats_early.webp",
       "width": 1080,
       "height": 1920,
-      "alt": "Against the spread, early games: model's likely winner, its line and chance to cover for 9 games. Best: CLE -3 52%, DET -9.5 52%, PHI -2.5 52%. Lowest: CHI -16.5 23%. Model estimate, not betting advice."
-    },
-    {
-      "id": "nfl_ats_late",
-      "title": "Model vs Spread: Late Games",
-      "pick_type": "against_spread",
-      "preview_file": "nfl_ats_late.preview.webp",
-      "full_file": "nfl_ats_late.webp",
-      "width": 1080,
-      "height": 1920,
-      "alt": "Against the spread, late and primetime games: model's likely winner, its line and chance to cover for 5 games. Best: LV -3 53%, SF -5.5 49%, BUF -2.5 47%. Lowest: SEA -9.5 37%. Lock candidate: LV -3 (53% cover). Model estimate, not betting advice."
+      "alt": "Against the spread, remaining games: model's likely winner, its line and chance to cover for 1 game. Best: JAX -6 43%. Lock candidate: JAX -6 (43% cover). Model estimate, not betting advice."
     }
   ]
 }
