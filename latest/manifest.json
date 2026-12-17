@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "date": "2026-12-16",
-  "generated_at": "2026-12-16T06:04:23-06:00",
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T05:59:05-06:00",
   "nfl_week": 14,
   "cards": [
     {
@@ -32,7 +32,7 @@
       "full_file": "nfl_expert_picks.webp",
       "width": 1080,
       "height": 1920,
-      "alt": "Week 14 straight-up picks grid from 9 published experts (CBS Sports, ESPN (11-analyst majority), NFL.com (5-editor majority)). Everyone who picked agreed on CLE, DET, CHI, HOU, CAR, SF, SEA, JAX."
+      "alt": "Week 14 straight-up picks grid from 2 published experts (CBS Sports, ESPN (7-analyst majority)). Everyone who picked agreed on SF, SEA, BUF, GB, PIT, TB, WSH, CIN, JAX, NYJ, DEN, LAR, MIN, KC."
     },
     {
       "id": "nfl_standings",
@@ -52,7 +52,7 @@
       "full_file": "nfl_ats_early.webp",
       "width": 1080,
       "height": 1920,
-      "alt": "Against the spread, early games: model's likely winner, its line and chance to cover for 11 games. Best: JAX +3.5 66%, PIT -2.5 53%, BUF -3 48%. Lowest: GB -13.5 34%. Lock candidate: JAX +3.5 (66% cover). Model estimate, not betting advice."
+      "alt": "Against the spread, early games: model's likely winner, its line and chance to cover for 11 games. Best: JAX +3 64%, TEN +1.5 56%, PIT -2.5 53%. Lowest: GB -13.5 34%. Model estimate, not betting advice."
     },
     {
       "id": "nfl_ats_late",
@@ -62,7 +62,7 @@
       "full_file": "nfl_ats_late.webp",
       "width": 1080,
       "height": 1920,
-      "alt": "Against the spread, late and primetime games: model's likely winner, its line and chance to cover for 5 games. Best: DET +4.5 64%, LAR -3.5 53%, NYJ -4.5 43%. Lowest: KC -10.5 38%. Model estimate, not betting advice."
+      "alt": "Against the spread, late and primetime games: model's likely winner, its line and chance to cover for 5 games. Best: DET +4.5 64%, LAR -3.5 53%, NYJ -5.5 40%. Lowest: DEN -7 37%. Lock candidate: DET +4.5 (64% cover). Model estimate, not betting advice."
     }
   ]
 }
