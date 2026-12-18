@@ -1,18 +1,18 @@
 {
   "schema": 2,
-  "date": "2026-12-17",
-  "generated_at": "2026-12-17T05:59:05-06:00",
-  "nfl_week": 14,
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T06:06:23-06:00",
+  "nfl_week": 15,
   "cards": [
     {
       "id": "nfl_scores",
-      "title": "NFL Week 14 Scoreboard",
+      "title": "NFL Week 15 Scoreboard",
       "pick_type": "straight_up",
       "preview_file": "nfl_scores.preview.webp",
       "full_file": "nfl_scores.webp",
       "width": 1080,
       "height": 1920,
-      "alt": "NFL Week 14 scoreboard. Final: MIN 10, NE 9; CIN 30, KC 20; CLE 27, ATL 13; DET 31, TEN 24 (+11 more)."
+      "alt": "NFL Week 15 scoreboard. Final: SF 31, LAC 21. 15 games remaining, from SEA at PHI Sat 4:00 PM CT to NE at KC Mon 7:15 PM CT, with TV networks."
     },
     {
       "id": "nfl_model_picks",
@@ -22,7 +22,7 @@
       "full_file": "nfl_model_picks.webp",
       "width": 1080,
       "height": 1920,
-      "alt": "Stats-only model straight-up win probabilities for 16 remaining Week 15 games (ignores injuries). Strongest: SF 76% over LAC, GB 73% over MIA, SEA 70% over PHI."
+      "alt": "Stats-only model straight-up win probabilities for 15 remaining Week 15 games (ignores injuries). Strongest: GB 73% over MIA, SEA 70% over PHI, KC 68% over NE."
     },
     {
       "id": "nfl_expert_picks",
@@ -32,7 +32,7 @@
       "full_file": "nfl_expert_picks.webp",
       "width": 1080,
       "height": 1920,
-      "alt": "Week 14 straight-up picks grid from 2 published experts (CBS Sports, ESPN (7-analyst majority)). Everyone who picked agreed on SF, SEA, BUF, GB, PIT, TB, WSH, CIN, JAX, NYJ, DEN, LAR, MIN, KC."
+      "alt": "Week 15 straight-up picks grid from 9 published experts (CBS Sports, ESPN (11-analyst majority), NFL.com (5-editor majority)). Everyone who picked agreed on SF, SEA, WSH, CIN, GB, TB, LAR, DEN, KC."
     },
     {
       "id": "nfl_standings",
@@ -52,7 +52,7 @@
       "full_file": "nfl_ats_early.webp",
       "width": 1080,
       "height": 1920,
-      "alt": "Against the spread, early games: model's likely winner, its line and chance to cover for 11 games. Best: JAX +3 64%, TEN +1.5 56%, PIT -2.5 53%. Lowest: GB -13.5 34%. Model estimate, not betting advice."
+      "alt": "Against the spread, early games: model's likely winner, its line and chance to cover for 10 games. Best: JAX +3 64%, TEN +1.5 56%, PIT -2.5 53%. Lowest: GB -13.5 34%. Model estimate, not betting advice."
     },
     {
       "id": "nfl_ats_late",
