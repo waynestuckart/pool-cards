@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "date": "2026-12-19",
-  "generated_at": "2026-12-19T06:05:52-06:00",
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20T06:04:17-06:00",
   "nfl_week": 15,
   "cards": [
     {
@@ -12,7 +12,7 @@
       "full_file": "nfl_scores.webp",
       "width": 1080,
       "height": 1920,
-      "alt": "NFL Week 15 scoreboard. Final: SF 31, LAC 21. 15 games remaining, from SEA at PHI 4:00 PM CT to NE at KC Mon 7:15 PM CT, with TV networks."
+      "alt": "NFL Week 15 scoreboard. Final: SF 31, LAC 21; SEA 25, PHI 17; BUF 34, CHI 28. 13 games remaining, from MIA at GB 12:00 PM CT to NE at KC Mon 7:15 PM CT, with TV networks."
     },
     {
       "id": "nfl_model_picks",
@@ -22,7 +22,7 @@
       "full_file": "nfl_model_picks.webp",
       "width": 1080,
       "height": 1920,
-      "alt": "Stats-only model straight-up win probabilities for 15 remaining Week 15 games (ignores injuries). Strongest: GB 73% over MIA, SEA 70% over PHI, KC 68% over NE."
+      "alt": "Stats-only model straight-up win probabilities for 13 remaining Week 15 games (ignores injuries). Strongest: GB 73% over MIA, KC 68% over NE, TB 63% over NO."
     },
     {
       "id": "nfl_expert_picks",
@@ -52,7 +52,7 @@
       "full_file": "nfl_ats_early.webp",
       "width": 1080,
       "height": 1920,
-      "alt": "Against the spread, early games: model's likely winner, its line and chance to cover for 10 games. Best: JAX +3.5 66%, TEN +1.5 56%, PIT -2.5 53%. Lowest: GB -14 32%. Lock candidate: JAX +3.5 (66% cover). Model estimate, not betting advice."
+      "alt": "Against the spread, early games: model's likely winner, its line and chance to cover for 8 games. Best: JAX +3.5 66%, TEN +1.5 56%, PIT -2.5 53%. Lowest: GB -13.5 34%. Lock candidate: JAX +3.5 (66% cover). Model estimate, not betting advice."
     },
     {
       "id": "nfl_ats_late",
@@ -62,7 +62,7 @@
       "full_file": "nfl_ats_late.webp",
       "width": 1080,
       "height": 1920,
-      "alt": "Against the spread, late and primetime games: model's likely winner, its line and chance to cover for 5 games. Best: DET +4.5 64%, LAR -3.5 53%, NYJ -5.5 40%. Lowest: DEN -7 37%. Model estimate, not betting advice."
+      "alt": "Against the spread, late and primetime games: model's likely winner, its line and chance to cover for 5 games. Best: DET +4.5 64%, LAR -3.5 53%, NYJ -4.5 43%. Lowest: KC -10.5 38%. Model estimate, not betting advice."
     }
   ]
 }
