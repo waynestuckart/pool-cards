@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "date": "2026-12-22",
-  "generated_at": "2026-12-22T06:07:04-06:00",
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T06:03:06-06:00",
   "nfl_week": 15,
   "cards": [
     {
@@ -62,7 +62,7 @@
       "full_file": "nfl_ats_late.webp",
       "width": 1080,
       "height": 1920,
-      "alt": "Against the spread, late and primetime games: model's likely winner, its line and chance to cover for 6 games. Best: PIT +3 60%, JAX -3.5 51%, LV -2.5 50%. Lowest: BAL -3 41%. Model estimate, not betting advice."
+      "alt": "Against the spread, late and primetime games: model's likely winner, its line and chance to cover for 6 games. Best: PIT +3 60%, DET -5.5 52%, JAX -3.5 51%. Lowest: BAL -3 41%. Model estimate, not betting advice."
     }
   ]
 }
