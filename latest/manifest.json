@@ -1,18 +1,18 @@
 {
   "schema": 2,
-  "date": "2026-12-24",
-  "generated_at": "2026-12-24T05:57:45-06:00",
-  "nfl_week": 15,
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T05:56:13-06:00",
+  "nfl_week": 16,
   "cards": [
     {
       "id": "nfl_scores",
-      "title": "NFL Week 15 Scoreboard",
+      "title": "NFL Week 16 Scoreboard",
       "pick_type": "straight_up",
       "preview_file": "nfl_scores.preview.webp",
       "full_file": "nfl_scores.webp",
       "width": 1080,
       "height": 1920,
-      "alt": "NFL Week 15 scoreboard. Final: SF 31, LAC 21; SEA 25, PHI 17; BUF 34, CHI 28; GB 28, MIA 7 (+12 more)."
+      "alt": "NFL Week 16 scoreboard. Final: HOU 17, PHI 13. 15 games remaining, from GB at CHI 12:00 PM CT to NYG at DET Mon 7:15 PM CT, with TV networks."
     },
     {
       "id": "nfl_model_picks",
@@ -22,7 +22,7 @@
       "full_file": "nfl_model_picks.webp",
       "width": 1080,
       "height": 1920,
-      "alt": "Stats-only model straight-up win probabilities for 16 remaining Week 16 games (ignores injuries). Strongest: DET 68% over NYG, CIN 63% over IND, JAX 61% over DAL."
+      "alt": "Stats-only model straight-up win probabilities for 15 remaining Week 16 games (ignores injuries). Strongest: DET 68% over NYG, CIN 63% over IND, JAX 61% over DAL."
     },
     {
       "id": "nfl_expert_picks",
@@ -32,7 +32,7 @@
       "full_file": "nfl_expert_picks.webp",
       "width": 1080,
       "height": 1920,
-      "alt": "Week 15 straight-up picks grid from 9 published experts (CBS Sports, ESPN (11-analyst majority), NFL.com (5-editor majority)). Everyone who picked agreed on SF, SEA, WSH, CIN, GB, TB, LAR, DEN, KC."
+      "alt": "Week 16 straight-up picks grid from 9 published experts (CBS Sports, ESPN (11-analyst majority), NFL.com (5-editor majority)). Everyone who picked agreed on CIN, MIN, NO, CAR, LAC, SF, JAX, DET."
     },
     {
       "id": "nfl_standings",
@@ -52,7 +52,7 @@
       "full_file": "nfl_ats_early.webp",
       "width": 1080,
       "height": 1920,
-      "alt": "Against the spread, early games: model's likely winner, its line and chance to cover for 10 games. Best: MIA +4.5 64%, SEA -3.5 51%, CHI -3.5 45%. Lowest: HOU -7 38%. Lock candidate: MIA +4.5 (64% cover). Model estimate, not betting advice."
+      "alt": "Against the spread, early games: model's likely winner, its line and chance to cover for 10 games. Best: MIA +4.5 64%, PIT +3 60%, SEA -3.5 51%. Lowest: MIN -7 38%. Lock candidate: MIA +4.5 (64% cover). Model estimate, not betting advice."
     },
     {
       "id": "nfl_ats_late",
@@ -62,7 +62,7 @@
       "full_file": "nfl_ats_late.webp",
       "width": 1080,
       "height": 1920,
-      "alt": "Against the spread, late and primetime games: model's likely winner, its line and chance to cover for 6 games. Best: PIT +3 60%, JAX -3.5 51%, DET -6 49%. Lowest: BAL -3 41%. Model estimate, not betting advice."
+      "alt": "Against the spread, late and primetime games: model's likely winner, its line and chance to cover for 5 games. Best: JAX -3.5 51%, DET -6 49%, LV -3 47%. Lowest: BAL -3 41%. Model estimate, not betting advice."
     }
   ]
 }
